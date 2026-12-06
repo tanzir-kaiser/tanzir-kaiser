@@ -4,7 +4,7 @@ Architect and founder of [Studio Archifiction](https://studioarchifiction.com/),
 
 The studio designs corporate offices, apartments, duplex homes and new buildings, with RAJUK-ready drawings, BOQ, custom furniture from our own workshop, and site supervision.
 
-Office interiors: https://studioarchifiction.com/services/office-interior-design-dhaka/
+Office interiors: https://studioarchifiction.com/services/office-interior-design/
 
 Residential interiors: https://studioarchifiction.com/services/residential-interior-design/
 
